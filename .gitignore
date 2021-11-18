@@ -1,7 +1,8 @@
 .gitattributes
-.env
 build
 artifacts
 .idea/*
 node_modules/*
 contracts/flattened/*.sol
+config.bat
+node_modules
